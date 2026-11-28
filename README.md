@@ -1,6 +1,6 @@
 <!-- <img width="600" alt="Image" src="https://github.com/user-attachments/assets/3bfedc16-d4f9-4954-b9d8-8e80444d7722" /> -->
 # Hi! I'm Prashant Pratap Singh
-An Undergraduate passionate about **Software Development, Data Structures & Algorithms and Competitive Programming.**
+An Undergraduate passionate about **Software Development, AI, Data Structures & Algorithms and Competitive Programming.**
 🚀 Focused on **full-stack development, system design, and building real-world software engineering projects**.
 
 
@@ -10,7 +10,7 @@ An Undergraduate passionate about **Software Development, Data Structures & Algo
 
 ## Projects
 
-1. **[Code Playground](https://github.com/prashant-pratap-singh/code-playground)**: A full-stack, browser-based IDE for writing and executing code.
+1. **[Code Playground](https://github.com/prashant-pratap-singh/code-playground)**: A full-stack, AI powered browser-based IDE for writing and executing code.
    - **Key Features:**
      - Built an interactive coding environment using **Monaco Editor** and **WebContainers** for in-browser code execution.
      - Integrated **Ollama** for AI-powered coding assistance using locally running LLMs.
