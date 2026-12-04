@@ -73,7 +73,7 @@ An Undergraduate passionate about **Software Development, AI, Data Structures & 
       <br><br>
       Max Rating: Knight (2059) ⭐
       <br>
-      Solved: 850+ Problems 🚀
+      Solved: 900+ Problems 🚀
     </td>
     <td align="center">
       <a href="https://www.codechef.com/users/cyborg_codes">
@@ -111,6 +111,6 @@ An Undergraduate passionate about **Software Development, AI, Data Structures & 
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=prashant-pratap-singh&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:312e81,100:6366f1&height=120&section=footer" width="100%"/> -->
