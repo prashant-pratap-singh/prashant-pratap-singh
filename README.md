@@ -98,13 +98,13 @@ An Undergraduate passionate about **Software Development, AI, Data Structures & 
 <table>
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.shion.dev/api?username=prashant-pratap-singh&theme=algolia&hide_border=false&include_all_commits=true&count_private=true" />
+      <img src="./profile/stats.svg" height="150" alt="GitHub Stats" />
     </td>
     <td align="center">
-      <img src="https://streak-stats.demolab.com/?user=prashant-pratap-singh&theme=algolia&hide_border=false" />
+      <img src="https://streak-stats.demolab.com/?user=prashant-pratap-singh&theme=algolia&hide_border=false" alt="GitHub Streak Stats" />
     </td>
     <td align="center">
-      <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=prashant-pratap-singh&theme=algolia&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
+      <img src="./profile/languages.svg" height="150" alt="Top Languages" />
     </td>
   </tr>
 </table>
