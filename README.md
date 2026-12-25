@@ -55,6 +55,8 @@ An Undergraduate passionate about **Software Development, AI, Data Structures & 
 
 ## Competitive Programming
 
+ICPC prelims 2026 rank 698 
+
 <table>
   <tr>
     <td align="center">
