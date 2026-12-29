@@ -103,7 +103,7 @@ ICPC prelims 2026 rank 698
       <img src="./profile/stats.svg" height="150" alt="GitHub Stats" />
     </td>
     <td align="center">
-      <img src="https://streak-stats.demolab.com/?user=prashant-pratap-singh&theme=algolia&hide_border=false&v=20261228" alt="GitHub Streak Stats" />
+      <img src="https://streak-stats.demolab.com/?user=prashant-pratap-singh&theme=algolia&hide_border=false&v=20261229" alt="GitHub Streak Stats" />
     </td>
     <td align="center">
       <img src="./profile/languages.svg" height="150" alt="Top Languages" />
